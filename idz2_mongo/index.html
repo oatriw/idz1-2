@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Чергування в лікарні</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="/script.js" defer></script>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Чергування в лікарні</h1>
+
+        <div class="card">
+            <h2>1. Перелік палат, у яких чергує обрана медсестра</h2>
+
+            <div class="form-row">
+                <select id="nurse_select"></select>
+
+                <button type="button" id="nurse_wards_btn">
+                    Показати палати
+                </button>
+
+                <button type="button" id="nurse_wards_history_btn">
+                    Показати попередній запит
+                </button>
+            </div>
+
+            <div id="nurse_wards_result" class="history-box"></div>
+        </div>
+
+        <div class="card">
+            <h2>2. Медсестри, які чергували в зазначеному відділенні</h2>
+
+            <div class="form-row">
+                <select id="department_select"></select>
+
+                <button type="button" id="department_nurses_btn">
+                    Показати медсестер
+                </button>
+
+                <button type="button" id="department_nurses_history_btn">
+                    Показати попередній запит
+                </button>
+            </div>
+
+            <div id="department_nurses_result" class="history-box"></div>
+        </div>
+
+        <div class="card">
+            <h2>3. Усі чергування у зазначену зміну в зазначеному відділенні</h2>
+
+            <div class="form-row">
+                <select id="shift_select"></select>
+                <select id="department_for_duty_select"></select>
+
+                <button type="button" id="shift_department_duties_btn">
+                    Показати чергування
+                </button>
+
+                <button type="button" id="shift_department_duties_history_btn">
+                    Показати попередній запит
+                </button>
+            </div>
+
+            <div id="shift_department_duties_result" class="history-box"></div>
+        </div>
+    </div>
+</body>
+
+</html>

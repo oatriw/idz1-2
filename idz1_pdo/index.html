@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Інтернет-магазин</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="/script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="page-wrapper">
+        <h1>Інтернет-магазин</h1>
+
+        <div class="search-card">
+            <h3>Товари в обраній категорії</h3>
+
+            <div class="form-row">
+                <label for="category">Оберіть категорію:</label>
+                <select id="category" name="category"></select>
+                <button type="button" id="category_btn">Пошук</button>
+            </div>
+
+            <table id="table_category">
+                <thead>
+                    <tr>
+                        <th>Виробник</th>
+                        <th>Назва</th>
+                        <th>Ціна</th>
+                        <th>Кількість</th>
+                        <th>Якість</th>
+                    </tr>
+                </thead>
+                <tbody id="table_body_category"></tbody>
+            </table>
+        </div>
+
+
+        <div class="search-card">
+            <h3>Товари вибраного виробника</h3>
+
+            <div class="form-row">
+                <label for="vendor">Оберіть виробника:</label>
+                <select id="vendor" name="vendor"></select>
+                <button type="button" id="vendor_btn">Пошук</button>
+            </div>
+
+            <table id="table_vendor">
+                <thead>
+                    <tr>
+                        <th>Категорія</th>
+                        <th>Назва</th>
+                        <th>Ціна</th>
+                        <th>Кількість</th>
+                        <th>Якість</th>
+                    </tr>
+                </thead>
+                <tbody id="table_body_vendor"></tbody>
+            </table>
+        </div>
+
+
+        <div class="search-card">
+            <h3>Товари в обраному ціновому діапазоні</h3>
+
+            <div class="form-row">
+                <label for="min_price">Від:</label>
+                <input type="number" id="min_price" name="min_price" required>
+
+                <label for="max_price">До:</label>
+                <input type="number" id="max_price" name="max_price" required>
+
+                <button type="button" id="price_btn">Пошук</button>
+            </div>
+
+            <table id="table_price">
+                <thead>
+                    <tr>
+                        <th>Категорія</th>
+                        <th>Виробник</th>
+                        <th>Назва</th>
+                        <th>Ціна</th>
+                        <th>Кількість</th>
+                        <th>Якість</th>
+                    </tr>
+                </thead>
+                <tbody id="table_body_price"></tbody>
+            </table>
+        </div>
+    </div>
+
+</body>
+
+</html>
